@@ -65,6 +65,160 @@ Check whether two rectangles overlap using their coordinates. If they overlap, c
 - Rectangle 2: (2, 2) to (6, 6)
 - Output: Rectangles overlap, Overlapping Area = 4 square units.
 
+# BLDay3
+
+## 9. Smart Thermostat Seasonal Energy Mode Selector
+
+**Description:**
+
+A thermostat system selects the appropriate cooling or heating mode based on the season and current room temperature.
+
+**Conditions:**
+- Summer (S):
+  - Above 28°C → High Cool
+  - 23°C to 28°C → Eco Cool
+  - Below 23°C → Fan Only
+- Winter (W):
+  - Below 16°C → High Heat
+  - 16°C to 22°C → Eco Heat
+  - Above 22°C → Fan Only
+
+**Concepts Used:**
+- If-else-if statements
+- Nested conditions
+- Character input handling
+
+**Example Input:**
+```text
+Season: S
+Room Temperature: 26
+```
+
+**Example Output:**
+```text
+Season: Summer | Temp: 26 C -> Mode: Eco Cool
+```
+
+---
+
+## 10. Combined Access Rights Checker (View, Edit, Delete)
+
+**Description:**
+
+A permission management system uses numeric flags to represent different access rights. The program checks whether View, Edit, and Delete permissions are available using a single permission code.
+
+**Permission Flags:**
+
+| Permission | Flag Value |
+|---|---:|
+| View | 1 |
+| Edit | 2 |
+| Delete | 4 |
+
+**Concepts Used:**
+- Bitwise AND (`&`) operator
+- Conditional operator (Ternary)
+- Independent permission checking
+
+**Example Input:**
+```text
+Permission Code: 5
+```
+
+**Example Output:**
+```text
+Code 5 -> View: Yes | Edit: No | Delete: Yes
+```
+
+**Explanation:**
+
+Permission code 5 contains View (1) and Delete (4) permissions. Edit (2) is not available.
+
+---
+
+## 11. University Ending Score & Honors Standing Converter
+
+**Description:**
+
+A university grading system calculates the percentage and 10-point score from three subject marks and determines the student's final academic standing.
+
+**Grading Conditions:**
+- Score >= 8.5 and every subject >= 50 → First Division with Distinction
+- Score >= 6.0 → First Division
+- Score >= 4.0 → Pass
+- Score below 4.0 or any subject below 40 → Fail
+
+**Concepts Used:**
+- Arithmetic calculations
+- If-else-if statements
+- Logical AND (`&&`) and OR (`||`) operators
+- Multiple condition checking
+
+**Example Input:**
+```text
+Marks: 92, 88, 90
+```
+
+**Example Output:**
+```text
+Percentage: 90.00% | Score: 9.00/10 | Standing: First Division with Distinction
+```
+
+**Explanation:**
+
+The total marks are 270 out of 300, resulting in 90% and a 9.00/10 score. Since all subjects are above 50 and the score is above 8.5, the student receives First Division with Distinction.
+
+---
+
+## 12. Water Supply Meter Tiered Commercial Bill
+
+**Description:**
+
+A commercial water billing system calculates the total bill based on water consumption using three progressive pricing slabs. It also applies a conservation rebate or a high-usage levy depending on consumption.
+
+**Pricing Slabs:**
+
+| Water Consumption | Rate per kL |
+|---|---:|
+| First 20 kL | Rs 15 |
+| Next 30 kL | Rs 28 |
+| Above 50 kL | Rs 42 |
+
+**Additional Conditions:**
+- Usage below 15 kL → Rs 100 conservation rebate
+- Usage above 60 kL → 12% water-stress levy on usage charge
+
+**Concepts Used:**
+- Progressive slab calculations
+- If-else-if statements
+- Percentage calculations
+- Arithmetic operations
+
+**Example Input:**
+```text
+Usage: 65 kL
+```
+
+**Example Calculation:**
+```text
+First 20 kL  = 20 × 15 = Rs 300
+Next 30 kL   = 30 × 28 = Rs 840
+Remaining 15 = 15 × 42 = Rs 630
+
+Usage Charge = Rs 1770
+Levy         = 1770 × 12% = Rs 212.40
+Total Bill   = Rs 1982.40
+```
+
+**Example Output:**
+```text
+Usage Charge: Rs 1770.00 | Levy (12%): Rs 212.40 | Total: Rs 1982.40
+```
+
+---
+
+
+
 ## Language
 **Java**
 
