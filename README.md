@@ -216,7 +216,27 @@ Usage Charge: Rs 1770.00 | Levy (12%): Rs 212.40 | Total: Rs 1982.40
 ```
 
 ---
+# BLDay4 Problems
 
+### 1. Train Arrival Time Calculator
+- Calculates train arrival time by adding travel duration to departure time.
+- Converts departure time into total minutes.
+- Calculates day rollover using division and modulo.
+- Displays arrival time in HH:MM format with days ahead.
+
+### 2. Parcel Delivery Priority Lane Score Assigner
+- Calculates parcel priority score based on shipment conditions.
+- Adds points for fragile, perishable, express and long-distance parcels.
+- Assigns priority tiers based on the final score:
+  - Tier-1 Urgent (Score >= 80)
+  - Tier-2 Fast (Score 40–79)
+  - Tier-3 Standard (Score < 40)
+    
+### 3. Coin Change Calculator
+- Calculates the change amount after deducting ticket fare from the paid amount.
+- Uses a greedy approach to distribute change using Indian currency denominations.
+- Denominations used: Rs. 500, 200, 100, 50, 10, 2 and 1.
+- Counts and displays the number of notes and coins required for each denomination.
 
 
 ## Language
