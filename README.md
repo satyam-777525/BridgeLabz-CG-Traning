@@ -216,7 +216,7 @@ Usage Charge: Rs 1770.00 | Levy (12%): Rs 212.40 | Total: Rs 1982.40
 ```
 
 ---
-# BLDay4 Problems
+# Day 4 Problems
 
 ### 1. Train Arrival Time Calculator
 - Calculates train arrival time by adding travel duration to departure time.
@@ -239,6 +239,67 @@ Usage Charge: Rs 1770.00 | Levy (12%): Rs 212.40 | Total: Rs 1982.40
 - Counts and displays the number of notes and coins required for each denomination.
 
 
+
+## Day 5 Problems
+
+### 1. Spiral Matrix Traversal
+- **Description:** Print all elements of a matrix in clockwise spiral order using four boundaries: top, bottom, left, and right.
+- **Example:**
+  ```text
+  Input:
+  [[1, 2, 3],
+   [4, 5, 6],
+   [7, 8, 9]]
+
+  Output:
+  1 2 3 6 9 8 7 4 5
+  ```
+
+### 2. Rotate Matrix 90 Degrees Clockwise
+- **Description:** Rotate a square matrix 90 degrees clockwise in place using transpose and reverse each row.
+- **Example:**
+  ```text
+  Input:
+  [[1, 2, 3],
+   [4, 5, 6],
+   [7, 8, 9]]
+
+  Output:
+  [[7, 4, 1],
+   [8, 5, 2],
+   [9, 6, 3]]
+  ```
+
+### 3. Saddle Point in Matrix
+- **Description:** Find an element that is the minimum in its row and maximum in its column.
+- **Example:**
+  ```text
+  Input:
+  [[3, 7, 8],
+   [9, 11, 13],
+   [15, 16, 17]]
+
+  Output:
+  Saddle Point: 15
+  Position: Row 3, Col 1
+  ```
+
+### 4. Pascal's Triangle (5 Rows)
+- **Description:** Generate the first 5 rows of Pascal's Triangle. Every row starts and ends with 1, and inner elements are calculated by adding the two elements directly above them.
+- **Example:**
+  ```text
+  Input:
+  Rows = 5
+
+  Output:
+  1
+  1 1
+  1 2 1
+  1 3 3 1
+  1 4 6 4 1
+  ```
+
+**Language:** Java
 ## Language
 **Java**
 
