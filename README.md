@@ -218,13 +218,13 @@ Usage Charge: Rs 1770.00 | Levy (12%): Rs 212.40 | Total: Rs 1982.40
 ---
 # Day 4 Problems
 
-### 1. Train Arrival Time Calculator
+### 13. Train Arrival Time Calculator
 - Calculates train arrival time by adding travel duration to departure time.
 - Converts departure time into total minutes.
 - Calculates day rollover using division and modulo.
 - Displays arrival time in HH:MM format with days ahead.
 
-### 2. Parcel Delivery Priority Lane Score Assigner
+### 14. Parcel Delivery Priority Lane Score Assigner
 - Calculates parcel priority score based on shipment conditions.
 - Adds points for fragile, perishable, express and long-distance parcels.
 - Assigns priority tiers based on the final score:
@@ -232,7 +232,7 @@ Usage Charge: Rs 1770.00 | Levy (12%): Rs 212.40 | Total: Rs 1982.40
   - Tier-2 Fast (Score 40–79)
   - Tier-3 Standard (Score < 40)
     
-### 3. Coin Change Calculator
+### 15. Coin Change Calculator
 - Calculates the change amount after deducting ticket fare from the paid amount.
 - Uses a greedy approach to distribute change using Indian currency denominations.
 - Denominations used: Rs. 500, 200, 100, 50, 10, 2 and 1.
@@ -242,7 +242,7 @@ Usage Charge: Rs 1770.00 | Levy (12%): Rs 212.40 | Total: Rs 1982.40
 
 ## Day 5 Problems
 
-### 1. Spiral Matrix Traversal
+### 16. Spiral Matrix Traversal
 - **Description:** Print all elements of a matrix in clockwise spiral order using four boundaries: top, bottom, left, and right.
 - **Example:**
   ```text
@@ -255,7 +255,7 @@ Usage Charge: Rs 1770.00 | Levy (12%): Rs 212.40 | Total: Rs 1982.40
   1 2 3 6 9 8 7 4 5
   ```
 
-### 2. Rotate Matrix 90 Degrees Clockwise
+### 17. Rotate Matrix 90 Degrees Clockwise
 - **Description:** Rotate a square matrix 90 degrees clockwise in place using transpose and reverse each row.
 - **Example:**
   ```text
@@ -270,7 +270,7 @@ Usage Charge: Rs 1770.00 | Levy (12%): Rs 212.40 | Total: Rs 1982.40
    [9, 6, 3]]
   ```
 
-### 3. Saddle Point in Matrix
+### 18. Saddle Point in Matrix
 - **Description:** Find an element that is the minimum in its row and maximum in its column.
 - **Example:**
   ```text
@@ -284,7 +284,7 @@ Usage Charge: Rs 1770.00 | Levy (12%): Rs 212.40 | Total: Rs 1982.40
   Position: Row 3, Col 1
   ```
 
-### 4. Pascal's Triangle (5 Rows)
+### 19. Pascal's Triangle (5 Rows)
 - **Description:** Generate the first 5 rows of Pascal's Triangle. Every row starts and ends with 1, and inner elements are calculated by adding the two elements directly above them.
 - **Example:**
   ```text
